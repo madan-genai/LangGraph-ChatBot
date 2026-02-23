@@ -42,3 +42,8 @@ Thumbs.db
 
 # Streamlit
 .streamlit/
+
+# Database files
+chatbot.db
+chatbot.db-shm
+chatbot.db-wal
